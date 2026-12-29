@@ -1,0 +1,7 @@
+exclude:
+  - "*.md"
+  - "docs"
+  - "package.json"
+  - "package-lock.json"
+  - "vite.config.js"
+  - "layout-config (1).json"
